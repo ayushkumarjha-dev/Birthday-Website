@@ -1,8 +1,6 @@
-import express from "express";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
+const express = require("express");
+const path = require("path");
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -13,5 +11,5 @@ app.get("/", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Template static fallback running at http://localhost:${PORT} (use "npx vercel dev" for /admin)`);
+  console.log(`Template server running at http://localhost:${PORT}`);
 });

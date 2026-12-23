@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var MAX_AUDIO_BYTES = 4400000; // Safe margin below Vercel's 4.5 MB limit
+  var MAX_AUDIO_BYTES = Math.floor(4.5 * 1024 * 1024); // 4.5 MB
   var MAX_IMAGE_DIM = 1600;
   var IMAGE_QUALITY = 0.82;
 
@@ -202,7 +202,7 @@
     if (!file) return Promise.reject(new Error("No file selected."));
     if (kind === "audio" && file.size > MAX_AUDIO_BYTES) {
       return Promise.reject(new Error(
-        "This file is " + formatSize(file.size) + ". Please compress it to under 4.2 MB (128 kbps MP3 works well)."
+        "This file is " + formatSize(file.size) + ". Please compress it to under 4.5 MB (128 kbps MP3 works well)."
       ));
     }
     var prep = kind === "image" ? compressImage(file) : Promise.resolve(file);
@@ -388,7 +388,7 @@
               renderActiveTab();
             } }) : null,
           ]),
-          el("small", { class: "media-meta", text: "Max 4.2 MB (MP3, M4A, OGG, WAV, or AAC). 128 kbps MP3 works best on free hosting." }),
+          el("small", { class: "media-meta", text: "Max 4.5 MB (MP3, M4A, OGG, WAV, or AAC). 128 kbps MP3 works best on free hosting." }),
         ]),
       ]),
     ]);
@@ -1970,7 +1970,7 @@
         showLogin("");
       }
     }).catch(function () {
-      showLogin("Could not reach the backend API. Run with `npx vercel dev` locally so /api/* functions are available.");
+      showLogin("Could not reach the backend API. Run with `npx netlify dev` locally so /api/* functions are available.");
     });
   }
 

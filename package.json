@@ -2,7 +2,6 @@
   "name": "reusable-celebration-template",
   "version": "1.0.0",
   "description": "Reusable customizable celebration website template",
-  "type": "module",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -11,7 +10,7 @@
     "test:qa": "python scripts/qa_index.py"
   },
   "dependencies": {
-    "@vercel/blob": "^3.0.1",
+    "@netlify/blobs": "^11.1.15",
     "express": "^4.19.2"
   },
   "engines": {

@@ -14,6 +14,5 @@ screenshots/
 # Environment secrets
 .env
 
-# Local Netlify / Vercel folders
+# Local Netlify folder
 .netlify
-.vercel
