@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Your Celebration Template",
+    "description": "A reusable customizable celebration template.",
+    "themeColor": "#FFF8F6",
+    "greeting": "Happy Birthday,",
+    "name": "Your Name",
+    "age": 25,
+    "birthDate": "",
+    "friendshipStartDate": "",
+    "birthdayDate": "",
+    "previewMode": true,
+    "dockTitle": "little moments",
+    "sheetClose": "close ♡",
+    "replayToast": "Round two. 🎉",
+    "eggFoundToast": "Okay, detective. You found it. 😊",
+    "eggBonusToast": "You found every hidden smile."
+  },
+  "gate": {
+    "enabled": true,
+    "ariaLabel": "Your gift",
+    "lede": "Insert Content Here…",
+    "hint": "tap me ♡",
+    "readyText": "Okay… here we go."
+  },
+  "theme": {
+    "preset": "pink-floral",
+    "colors": {
+      "bgBase": "#FFF8F6",
+      "bgPure": "#FFFDFB",
+      "bgSoft": "#FAD1DC",
+      "bgBlush": "#F9C5D1",
+      "primary": "#ED8FA8",
+      "accent": "#FF8FAF",
+      "peony": "#F7B6C8",
+      "cream": "#FFF0E8",
+      "champagne": "#F6D7C8",
+      "leaf": "#9FB398",
+      "sage": "#B9C9B0",
+      "inkPrimary": "#5B414B",
+      "inkSecondary": "#6F545E",
+      "inkMuted": "#8C6C78"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Inter",
+      "handwriting": "Caveat"
+    }
+  },
+  "sections": [
+    { "id": "hero", "label": "the beginning", "visible": true },
+    { "id": "cake", "label": "make a wish", "visible": true },
+    { "id": "gallery", "label": "our photos", "visible": true },
+    { "id": "roseMemory", "label": "a little memory", "visible": true },
+    { "id": "story", "label": "our story", "visible": true },
+    { "id": "reasons", "label": "{count} reasons", "visible": true },
+    { "id": "sky", "label": "wishing sky", "visible": true },
+    { "id": "capsule", "label": "little memories", "visible": true },
+    { "id": "unsaid", "label": "what I don't say", "visible": true },
+    { "id": "counter", "label": "how long we've got", "visible": true },
+    { "id": "voice", "label": "your voice", "visible": true },
+    { "id": "letter", "label": "the letter", "visible": true },
+    { "id": "scratch", "label": "scratch card", "visible": true },
+    { "id": "secret", "label": "don't press this", "visible": true },
+    { "id": "countdown", "label": "how long you've been here", "visible": true },
+    { "id": "gift", "label": "a little gift", "visible": true },
+    { "id": "finale", "label": "the very end", "visible": true }
+  ],
+  "media": {
+    "manifest": {}
+  },
+  "audio": {
+    "voiceNote": {
+      "mediaId": null,
+      "url": "",
+      "title": "A little message from me"
+    },
+    "tracks": {
+      "welcome": {
+        "mediaId": null,
+        "url": "",
+        "title": "Welcome Melody",
+        "sub": "Soft Acoustic 🌸",
+        "targetVol": 0.22,
+        "motif": "gentleGarden"
+      },
+      "reasons": {
+        "mediaId": null,
+        "url": "",
+        "title": "Soft Scrapbook Piano",
+        "sub": "Gallery & Reasons 🦋",
+        "targetVol": 0.18,
+        "motif": "softPiano"
+      },
+      "letter": {
+        "mediaId": null,
+        "url": "",
+        "title": "Emotional Piano & Strings",
+        "sub": "Quiet Moments 💌",
+        "targetVol": 0.15,
+        "motif": "emotionalPiano"
+      },
+      "finale": {
+        "mediaId": null,
+        "url": "",
+        "title": "Celebration Melody",
+        "sub": "The Finale ✨",
+        "targetVol": 0.24,
+        "motif": "warmFinale"
+      }
+    }
+  },
+  "content": {
+    "hero": {
+      "ariaLabel": "Birthday greeting",
+      "note": "Add Your Description Here ♡",
+      "photo": null,
+      "photoAlt": "Portrait placeholder",
+      "photoCaption": "Your Image Caption Here ♡",
+      "milestoneLabel": "Insert Milestone Here",
+      "handLine": "Your Heading Here… 🥺",
+      "lede": "Lorem Ipsum Dolor Sit Amet. Insert Content Here.",
+      "whisper": "Sample Text Goes Here. 🌷",
+      "scrollText": "come a little closer"
+    },
+    "cake": {
+      "ariaLabel": "Birthday cake",
+      "eyebrow": "Insert Section Label",
+      "heading": "Make a selection.",
+      "lede": "Tap the placeholders — replace this text with your own content.",
+      "candleWordSingular": "candle left",
+      "candleWordPlural": "candles left",
+      "doneMessage": "Wish made. Noted. Filed under “will happen”.",
+      "doneToast": "Okay — wish officially registered. 😊"
+    },
+    "gallery": {
+      "ariaLabel": "Photo gallery",
+      "eyebrow": "Insert Gallery Label",
+      "heading": "Image Gallery Placeholder",
+      "whisper": "Sample Text Goes Here.",
+      "hint": "swipe ♡",
+      "placeholderText": "add one here",
+      "emptyCardTitle": "This space is intentionally empty.",
+      "emptyCardText": "Because we haven't made this memory yet.",
+      "emptyCardCta": "another little memory →",
+      "emptyCardToast": "Here's to all our memories still to come! 🌸",
+      "photos": [
+        { "mediaId": null, "src": "", "fallback": "", "title": "Image Placeholder 01", "caption": "Your Message Here", "note": "Your Image Note", "focal": "center center", "alt": "Generic image placeholder" },
+        { "mediaId": null, "src": "", "fallback": "", "title": "Image Placeholder 02", "caption": "Add Your Description Here", "note": "Insert Content Here", "focal": "center center", "alt": "Generic image placeholder" },
+        { "mediaId": null, "src": "", "fallback": "", "title": "Image Placeholder 03", "caption": "Lorem Ipsum Dolor Sit Amet", "note": "Sample Text Goes Here", "focal": "center center", "alt": "Generic image placeholder" }
+      ]
+    },
+    "roseMemory": {
+      "ariaLabel": "A little memory I still have",
+      "eyebrow": "one of those little memories 🌸",
+      "heading": "A Little Memory I Still Have 🌹",
+      "lede": "You probably sent these without thinking much about it… but I kept them.",
+      "whisper": "from a few years ago • kept safely ever since",
+      "cards": [
+        { "mediaId": null, "src": "", "alt": "Keepsake placeholder 1", "tag": "one of those little memories 🌹", "caption": "“Add a keepsake photo and note in the admin panel.”" },
+        { "mediaId": null, "src": "", "alt": "Keepsake placeholder 2", "tag": "", "caption": "“And then there was this ♥”" }
+      ]
+    },
+    "story": {
+      "ariaLabel": "Our story",
+      "eyebrow": "our little archive",
+      "heading": "Our story, in the order I remember it",
+      "lede": "No dates. Just the things that stuck.",
+      "whisper": "you remember all of this, right?",
+      "emptyText": "Nothing here yet — add a few memories in the admin panel.",
+      "memories": [
+        { "title": "Your Memory Title", "text": "Lorem Ipsum Dolor Sit Amet.", "note": "Insert Content Here", "date": "" },
+        { "title": "Add Your Description Here", "text": "Your Message Here", "note": "Sample Text Goes Here", "date": "" },
+        { "title": "Sample Memory Title", "text": "Add Your Description Here.", "note": "Insert Content Here", "date": "" }
+      ]
+    },
+    "reasons": {
+      "ariaLabel": "{count} reasons",
+      "eyebrow": "{count} little reasons...",
+      "whisper": "because one birthday message wasn't nearly enough.",
+      "heading": "{count} Reasons Why You're Amazing",
+      "hand": "One for every moment that made you shine. 🌸",
+      "startButton": "Swipe → or Tap to begin ♡",
+      "barTitle": "{count} Reasons",
+      "dedication": "Happy {ordinalAge}, {name}.",
+      "nextCue": "tap for the next little reason → ♡",
+      "lastCue": "the finale ♡",
+      "climaxTop": "Insert Content Here.",
+      "climaxSub": "Lorem Ipsum Dolor Sit Amet.",
+      "climaxTitle": "Your Celebration Title ♡",
+      "climaxButton": "Continue Exploring ↓",
+      "milestones": [
+        { "index": 3, "message": "our songs & little jokes… ♡" },
+        { "index": 7, "message": "so many quiet, special memories… ♡" },
+        { "index": 11, "message": "halfway through, and so much love left… ♡" },
+        { "index": 15, "message": "one more little thing… ♡" },
+        { "index": 19, "message": "almost at the grand finale… ♡" }
+      ],
+      "items": [
+        { "g": "01", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Insert Content Here", "a": "#F7B6C8", "l": "l01", "mo": "rise", "s": "petal", "c": 12 },
+        { "g": "02", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Sample Text Goes Here", "a": "#F1E0C2", "l": "l02", "mo": "float", "s": "round", "c": 12 },
+        { "g": "03", "t": "Insert Title", "x": "Your Message Here", "tag": "Insert Content Here", "a": "#FBC3D6", "l": "l03", "mo": "burst", "s": "bolt", "c": 14 },
+        { "g": "04", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Sample Text Goes Here", "a": "#FFD6E2", "l": "l04", "mo": "wave", "s": "ring", "c": 12 },
+        { "g": "05", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Insert Content Here", "a": "#FFB98A", "l": "l05", "mo": "pulse", "s": "diamond", "c": 12 },
+        { "g": "06", "t": "Insert Title", "x": "Your Message Here", "tag": "Sample Text Goes Here", "a": "#FFB3C8", "l": "l06", "mo": "burst", "s": "ribbon", "c": 14 },
+        { "g": "07", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Insert Content Here", "a": "#F2EEF0", "l": "l07", "mo": "orbit", "s": "round", "c": 12 },
+        { "g": "08", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Sample Text Goes Here", "a": "#FFC6D9", "l": "l08", "mo": "fall", "s": "petal", "c": 12 },
+        { "g": "09", "t": "Insert Title", "x": "Your Message Here", "tag": "Insert Content Here", "a": "#FAD1DC", "l": "l09", "mo": "float", "s": "round", "c": 12 },
+        { "g": "10", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Sample Text Goes Here", "a": "#B7D9D2", "l": "l10", "mo": "twinkle", "s": "diamond", "c": 12 },
+        { "g": "11", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Insert Content Here", "a": "#FFD9B0", "l": "l11", "mo": "rise", "s": "round", "c": 12 },
+        { "g": "12", "t": "Insert Title", "x": "Your Message Here", "tag": "Sample Text Goes Here", "a": "#E9E4B8", "l": "l12", "mo": "drift", "s": "glow", "c": 12 },
+        { "g": "13", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Insert Content Here", "a": "#FF8FAF", "l": "l13", "mo": "burst", "s": "ribbon", "c": 14 },
+        { "g": "14", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Sample Text Goes Here", "a": "#FFE4E8", "l": "l14", "mo": "twinkle", "s": "star", "c": 12 },
+        { "g": "15", "t": "Insert Title", "x": "Your Message Here", "tag": "Insert Content Here", "a": "#F9C5D1", "l": "l15", "mo": "spiral", "s": "star", "c": 12 },
+        { "g": "16", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Sample Text Goes Here", "a": "#FF9FB6", "l": "l16", "mo": "pulse", "s": "heart", "c": 12 },
+        { "g": "17", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Insert Content Here", "a": "#B8E6D6", "l": "l17", "mo": "drift", "s": "round", "c": 12 },
+        { "g": "18", "t": "Insert Title", "x": "Your Message Here", "tag": "Sample Text Goes Here", "a": "#ED8FA8", "l": "l18", "mo": "fall", "s": "star", "c": 12 },
+        { "g": "19", "t": "Your Title Here", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Insert Content Here", "a": "#FFCF8F", "l": "l19", "mo": "float", "s": "round", "c": 12 },
+        { "g": "20", "t": "Sample Heading", "x": "Add Your Description Here.", "tag": "Sample Text Goes Here", "a": "#FFC2A8", "l": "l20", "mo": "wave", "s": "heart", "c": 12 },
+        { "g": "21", "t": "Insert Title", "x": "Your Message Here", "tag": "Insert Content Here", "a": "#F7AFC4", "l": "l21", "mo": "twinkle", "s": "glow", "c": 12 },
+        { "g": "22", "t": "Final Placeholder", "x": "Lorem Ipsum Dolor Sit Amet.", "tag": "Insert Content Here", "a": "#FFF0E8", "l": "l22", "mo": "orbit", "s": "glow", "c": 14 }
+      ]
+    },
+    "sky": {
+      "ariaLabel": "Wishing sky",
+      "eyebrow": "Reason {count} unlocked the sky",
+      "heading": "Make a wish under the flowers",
+      "sub": "Tap anywhere. I'll send one up for you.",
+      "orbLabel": "make a wish ♡",
+      "buttonText": "Send a wish",
+      "idleText": "Tap anywhere. I'll send one up for you.",
+      "countSingular": "wish sent",
+      "countPlural": "wishes sent",
+      "emotionalNoteLine1": "Make as many wishes as you want…",
+      "emotionalNoteLine2": "I'll keep sending them up for you. ♡",
+      "milestone5": "Okay… I think the sky is listening now. ✨",
+      "milestone10": "That's enough wishes for one night… unless you have one more. 👀♡",
+      "secretTrigger": 7,
+      "secretLead": "Psst… this one is from me.",
+      "secretText": "I hope you always know how genuinely special you are to me. ♡",
+      "wishes": [
+        "Your Message Here",
+        "Insert Content Here",
+        "Add Your Description Here",
+        "Lorem Ipsum Dolor Sit Amet",
+        "Sample Text Goes Here"
+      ]
+    },
+    "capsule": {
+      "ariaLabel": "Memory capsule",
+      "eyebrow": "The capsule",
+      "heading": "Open a random memory",
+      "note": "you remember this one? 👀",
+      "openedNote": "You remember this one, right?",
+      "vaultTitle": "The vault",
+      "vaultText": "Press the button and I'll pull one out at random.",
+      "buttonText": "open a random memory ♡",
+      "emptyToast": "No memories added yet.",
+      "tags": ["ours", "still funny", "no context needed", "this one again", "unexplainable", "classic"]
+    },
+    "unsaid": {
+      "ariaLabel": "Things I never say enough",
+      "eyebrow": "THINGS I NEVER SAY ENOUGH",
+      "nextText": "there's more I never say…",
+      "items": [
+        { "line": "Your Message Here", "note": "Insert Note Here" },
+        { "line": "Add Your Description Here", "note": "Insert Content Here" },
+        { "line": "Lorem Ipsum Dolor Sit Amet", "note": "Sample Text Goes Here" },
+        { "line": "Insert Content Here", "note": "Your Message Here" },
+        { "line": "Sample Text Goes Here", "note": "Add Your Description Here" }
+      ]
+    },
+    "counter": {
+      "ariaLabel": "Milestone counter",
+      "eyebrow": "The Record",
+      "heading": "Your Milestone Title",
+      "sub": "Add Your Description Here.",
+      "exactDateLabel": "Insert Date and Time",
+      "emptyText": "We've been counting laughs, not days.",
+      "noteHeading": "If you ever forget me, just come back here…",
+      "noteBody": "and see how many days, hours and little moments we've already been friends.",
+      "noteStill": "And we're still counting. ♡",
+      "footerLine": "countless laughs · countless conversations · still counting"
+    },
+    "voice": {
+      "ariaLabel": "A voice note",
+      "eyebrow": "A LITTLE SOMETHING JUST FOR YOU ♡",
+      "heading": "A little message from me",
+      "subtitle": "Some things are better said than typed... 🌷",
+      "idleStatus": "A little message just for you ♡",
+      "playingStatus": "Playing a little message for you ♡",
+      "pausedStatus": "Paused",
+      "endedStatus": "I hope that made you smile. ♡",
+      "instruction": "♡ Tap to play, and stay till the end for a little message from me ♡",
+      "sealedTitle": "Your voice note will appear here.",
+      "sealedSub": "Upload a voice note in the admin panel and this becomes a player.",
+      "sealedBtn": "Read the handwritten message instead 💌",
+      "heartBtn": "Send a little heart ♡",
+      "heartToast": "Just a little reminder that you're appreciated. 🌷",
+      "card": {
+        "stamp": "FOR {name} ♡",
+        "title": "Your Heading Here 🌷",
+        "subtitle": "“Add Your Description Here…”",
+        "salutation": "{name}, ❤️",
+        "paragraphs": [
+          "Lorem Ipsum Dolor Sit Amet. Insert Content Here.",
+          "Add Your Description Here. Your Message Here.",
+          "Sample Text Goes Here.",
+          "Insert Closing Text…"
+        ],
+        "coreText": "Your Message Here. ❤️",
+        "highlightLine": "“Lorem Ipsum Dolor Sit Amet. ♡”",
+        "closing": "Add Your Description Here. 🌹",
+        "signature": "— Someone who believes in you"
+      }
+    },
+    "letter": {
+      "ariaLabel": "A letter for you",
+      "eyebrow": "Don't rush this part",
+      "heading": "Open this when you're ready",
+      "whisper": "okay… this part is actually serious.",
+      "envelopeAddress": "For {name} ♡",
+      "hint": "Open this when you're ready.",
+      "hintCue": "(tap the seal ♡)",
+      "badge": "Special Delivery ♡",
+      "stamp": "INSERT • DATE – FOREVER",
+      "dear": "Dear {name},",
+      "body": [
+        "Lorem Ipsum Dolor Sit Amet.",
+        "Add Your Description Here.",
+        "Insert Content Here.",
+        "Your Message Here.",
+        "Sample Text Goes Here."
+      ],
+      "sig": "Best regards,",
+      "note": "Insert Your Signature",
+      "highlights": [
+        "actual effort",
+        "memories I wouldn't trade for anything",
+        "one of the most important people in my life",
+        "wonderfully weird"
+      ]
+    },
+    "scratch": {
+      "ariaLabel": "Scratch card",
+      "eyebrow": "One for you",
+      "heading": "There might be something here for you…",
+      "foilText": "S C R A T C H   H E R E",
+      "title": "YOUR GIFT TITLE 🎁",
+      "sub": "Add Your Description Here.",
+      "hint": "scratch me ♡",
+      "revealedStat": "yours — take a screenshot of this one",
+      "revealedToast": "Revealed. 🎁"
+    },
+    "secret": {
+      "ariaLabel": "A hidden surprise",
+      "eyebrow": "Careful",
+      "heading": "Don't press this unless you're curious…",
+      "hint": "hold it for a second and a half",
+      "message": "Your Message Here",
+      "toast": "Told you it was worth it. ✨",
+      "holdMs": 1400
+    },
+    "countdown": {
+      "ariaLabel": "Live age time capsule",
+      "badge": "A TINY WINDOW INTO YOUR STORY ♡",
+      "heading": "How long have you been here? ♡",
+      "subtitle": "Insert milestone details here. ♡",
+      "heroTag": "of being you ♡",
+      "heroNote": "Your milestone placeholder ♡",
+      "startDateLabel": "INSERT DATE",
+      "startDesc": "Add a description",
+      "endDateLabel": "TODAY",
+      "endDesc": "Insert a milestone",
+      "daysBadge": "every single sunrise ♡",
+      "daysLabel": "DAYS ALIVE",
+      "daysSub": "Add Your Description Here. ♡",
+      "bornLabel": "Born on Insert Date ♡",
+      "emptyApproxText": "Add a birth date in the admin panel to start the live counter.",
+      "footerMsg": "Lorem Ipsum Dolor Sit Amet. ♡",
+      "footerNote": "Insert Content Here. 👀",
+      "lockedTitle": "Something special unlocks at midnight",
+      "lockedRibbon": "unlocked"
+    },
+    "gift": {
+      "ariaLabel": "A special gift",
+      "eyebrow": "Your Surprise Heading",
+      "heading": "A Little Gift For You 🎁",
+      "subhead": "Some gifts can't be wrapped.",
+      "prompt": "Enter your date of birth to unlock this one.",
+      "unlockButton": "Unlock My Gift ♡",
+      "wrongHint": "Hint: Think of your special day... 🌸",
+      "unsetHint": "Set an unlock date in the admin panel to lock this gift.",
+      "unlockDate": "",
+      "revealedEyebrow": "SPECIAL BIRTHDAY PROMISE ♡",
+      "revealedTitle": "Your Gift Message",
+      "revealedParagraphs": [
+        "Dear {name}… ♡",
+        "Lorem Ipsum Dolor Sit Amet.",
+        "Add Your Description Here.",
+        "Insert Content Here.",
+        "Your Message Here.",
+        "Sample Text Goes Here."
+      ],
+      "revealedClimax": "Insert Final Gift Message. ♡",
+      "revealedSignoff": "— Someone who is always cheering for you"
+    },
+    "finale": {
+      "ariaLabel": "Finale",
+      "big": "YOU ARE SO LOVED",
+      "midTemplate": "Happy {ordinalAge}, {name}. ❤️",
+      "hand1": "Here's to all the memories we've made…",
+      "hand2": "…and all the ones we haven't made yet.",
+      "replayButton": "Celebrate again",
+      "lockedBig": "NOT YET.",
+      "lockedMid": "Come back at midnight.",
+      "lockedHand": "There is something waiting here for you."
+    }
+  }
+}

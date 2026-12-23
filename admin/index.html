@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFF8F6">
+  <title>Admin Panel — Celebration Template</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFF8F6'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ED8FA8'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23FFFDFB'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <!-- Auth Loading -->
+  <div id="authLoading" class="center-screen">
+    <div class="card compact">
+      <div class="brand-mark">🌸</div>
+      <p class="muted">Checking your session…</p>
+    </div>
+  </div>
+
+  <!-- Login View -->
+  <div id="loginView" class="center-screen" hidden>
+    <form id="loginForm" class="card login-card" autocomplete="off">
+      <div class="brand-mark">🌸</div>
+      <h1>Admin Panel</h1>
+      <p class="muted">Sign in to edit your celebration site.</p>
+
+      <div id="unconfiguredAlert" class="alert warn" hidden>
+        <strong>Admin login isn't set up yet.</strong><br>
+        Run <code>node scripts/hash-password.mjs "YourStrongPassword"</code> and add
+        <code>ADMIN_PASSWORD_HASH</code> and <code>SESSION_SECRET</code> to your environment variables, then restart.
+      </div>
+
+      <label class="field">
+        <span>Password</span>
+        <div class="pwd-row">
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter admin password" required>
+          <button id="togglePwdBtn" type="button" class="btn ghost icon-btn" aria-label="Show password">👁</button>
+        </div>
+      </label>
+
+      <div id="loginError" class="alert error" role="alert" hidden></div>
+
+      <button id="loginSubmit" type="submit" class="btn primary full">Sign in</button>
+      <a href="/" class="back-link">← Back to website</a>
+    </form>
+  </div>
+
+  <!-- Main Admin App -->
+  <div id="adminApp" class="app" hidden>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menuToggle" type="button" class="btn ghost icon-btn mobile-only" aria-label="Toggle menu">☰</button>
+        <div class="brand">
+          <span class="brand-dot">🌸</span>
+          <div>
+            <strong>Celebration Admin</strong>
+            <span id="saveStatus" class="status-pill saved">All changes saved</span>
+          </div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button id="previewToggleBtn" type="button" class="btn ghost sm" aria-pressed="false">Preview</button>
+        <button id="saveNowBtn" type="button" class="btn primary sm">Save draft</button>
+        <button id="logoutBtn" type="button" class="btn ghost sm">Log out</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <nav id="sidebar" class="sidebar" aria-label="Admin sections">
+        <div class="nav-group-title">Content</div>
+        <button type="button" class="nav-item active" data-tab="general"><span>✨</span> General &amp; Gate</button>
+        <button type="button" class="nav-item" data-tab="hero"><span>🎀</span> Hero &amp; Portrait</button>
+        <button type="button" class="nav-item" data-tab="cake"><span>🎂</span> Birthday Cake</button>
+        <button type="button" class="nav-item" data-tab="gallery"><span>📸</span> Photo Gallery</button>
+        <button type="button" class="nav-item" data-tab="roseMemory"><span>🌹</span> Keepsake Cards</button>
+        <button type="button" class="nav-item" data-tab="story"><span>📖</span> Story Timeline</button>
+        <button type="button" class="nav-item" data-tab="reasons"><span>💗</span> Reasons <em id="navReasonsCount" class="badge">22</em></button>
+        <button type="button" class="nav-item" data-tab="sky"><span>🌙</span> Wishing Sky</button>
+        <button type="button" class="nav-item" data-tab="capsule"><span>🎁</span> Memory Capsule</button>
+        <button type="button" class="nav-item" data-tab="unsaid"><span>🦋</span> Unsaid Lines</button>
+        <button type="button" class="nav-item" data-tab="counter"><span>⏳</span> Milestone Counter</button>
+        <button type="button" class="nav-item" data-tab="voice"><span>🎙</span> Voice Note</button>
+        <button type="button" class="nav-item" data-tab="music"><span>🎵</span> Section Music</button>
+        <button type="button" class="nav-item" data-tab="letter"><span>💌</span> Letter</button>
+        <button type="button" class="nav-item" data-tab="scratch"><span>🪄</span> Scratch Card</button>
+        <button type="button" class="nav-item" data-tab="secret"><span>🤫</span> Secret Hold</button>
+        <button type="button" class="nav-item" data-tab="countdown"><span>🕒</span> Live Age Capsule</button>
+        <button type="button" class="nav-item" data-tab="gift"><span>🎀</span> Locked Gift</button>
+        <button type="button" class="nav-item" data-tab="finale"><span>🎆</span> Finale</button>
+
+        <div class="nav-group-title">Site &amp; Publishing</div>
+        <button type="button" class="nav-item" data-tab="sections" id="navSections"><span>↕️</span> Sections Order</button>
+        <button type="button" class="nav-item" data-tab="theme" id="navTheme"><span>🎨</span> Theme &amp; Fonts</button>
+        <button type="button" class="nav-item" data-tab="publish" id="navPublish"><span>🚀</span> Publish &amp; Backup</button>
+      </nav>
+      <div id="sidebarBackdrop" class="sidebar-backdrop" hidden></div>
+
+      <main class="editor-main">
+        <div id="validationBanner" class="alert error" role="alert" hidden></div>
+        <div id="editorPane" class="editor-pane"></div>
+      </main>
+
+      <aside id="previewPane" class="preview-pane" aria-label="Live draft preview" hidden>
+        <div class="preview-bar">
+          <div class="preview-controls">
+            <button id="pvMobileBtn" type="button" class="btn ghost sm active-seg" title="Mobile 390px">Phone</button>
+            <button id="pvDesktopBtn" type="button" class="btn ghost sm" title="Desktop width">Desktop</button>
+            <select id="pvJump" class="pv-jump" aria-label="Jump to section">
+              <option value="">Jump to…</option>
+            </select>
+          </div>
+          <div class="preview-controls">
+            <button id="pvRefreshBtn" type="button" class="btn ghost sm" title="Reload preview">↻</button>
+            <a href="/?preview=draft" target="_blank" rel="noopener" class="btn ghost sm" title="Open in new tab">↗</a>
+            <button id="pvCloseBtn" type="button" class="btn ghost sm" aria-label="Close preview">✕</button>
+          </div>
+        </div>
+        <div id="previewStage" class="preview-stage is-mobile">
+          <iframe id="previewFrame" title="Live draft preview"></iframe>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div id="adminToast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/admin/vendor/fflate.min.js"></script>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

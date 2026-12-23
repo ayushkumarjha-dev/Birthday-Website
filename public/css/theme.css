@@ -1,0 +1,47 @@
+/* ===========================================================================
+   public/css/theme.css
+   Semantic theme variables defaulting to the exact Pink Floral palette.
+   Loaded after the main stylesheet so /admin theme edits apply everywhere
+   while keeping the default look pixel-identical.
+   =========================================================================== */
+:root {
+  --f-sans: var(--f-ui);
+  --f-display: var(--f-serif);
+}
+
+/* Only apply dynamic background/accent overrides when custom theme is active */
+html[data-custom-theme="1"] body {
+  background: var(--w-warm) !important;
+  color: var(--i-2) !important;
+}
+html[data-custom-theme="1"] .bg {
+  background:
+    radial-gradient(130% 90% at 50% -12%, color-mix(in srgb, var(--w-pure) 96%, transparent) 0%, color-mix(in srgb, var(--w-warm) 92%, transparent) 25%, color-mix(in srgb, var(--p-baby) 78%, transparent) 55%, color-mix(in srgb, var(--p-soft) 45%, transparent) 85%, color-mix(in srgb, var(--w-warm) 95%, transparent) 100%),
+    linear-gradient(180deg, var(--w-warm) 0%, color-mix(in srgb, var(--p-baby) 35%, var(--w-pure)) 50%, var(--w-warm) 100%) !important;
+}
+html[data-custom-theme="1"] .btn.primary {
+  background: linear-gradient(150deg, var(--w-pure), var(--p-baby) 46%, var(--p-hot)) !important;
+  color: var(--i-1) !important;
+}
+html[data-custom-theme="1"] .h-sec,
+html[data-custom-theme="1"] .hero-name,
+html[data-custom-theme="1"] .voice-title,
+html[data-custom-theme="1"] .age-title,
+html[data-custom-theme="1"] .sky-title {
+  color: var(--i-1) !important;
+}
+html[data-custom-theme="1"] .eyebrow,
+html[data-custom-theme="1"] .lede,
+html[data-custom-theme="1"] .whisper,
+html[data-custom-theme="1"] .hand {
+  color: var(--i-3);
+}
+html[data-custom-theme="1"] .hero-age-stamp .has-num,
+html[data-custom-theme="1"] .gift-heading,
+html[data-custom-theme="1"] .letter-title,
+html[data-custom-theme="1"] .cap-title {
+  color: var(--i-1);
+}
+html[data-custom-theme="1"] .dock .neu {
+  color: var(--i-1);
+}
